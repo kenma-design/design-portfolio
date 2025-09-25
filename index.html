@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yuki Tanaka | Visual Design Portfolio</title>
+    <meta
+      name="description"
+      content="ビジュアルデザイナー田中ユキのポートフォリオ。ブランディング、UI/UX、グラフィックデザインの制作事例を紹介。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a href="#top" class="logo">Yuki Tanaka</a>
+        <nav class="site-nav" aria-label="主要ナビゲーション">
+          <button class="nav-toggle" aria-controls="primary-navigation" aria-expanded="false">
+            <span class="sr-only">メニューを開く</span>
+            <span class="nav-toggle-line"></span>
+            <span class="nav-toggle-line"></span>
+            <span class="nav-toggle-line"></span>
+          </button>
+          <ul id="primary-navigation" class="nav-list">
+            <li><a href="#works">Works</a></li>
+            <li><a href="#process">Process</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="container">
+          <div class="hero__copy">
+            <span class="hero__badge">Visual &amp; Brand Designer</span>
+            <h1 id="hero-heading">
+              伝わるデザインで<br />
+              ビジネスに価値を。
+            </h1>
+            <p>
+              デザイン戦略からビジュアル表現まで。ブランドの核心を捉え、
+              ユーザーとの心地よい接点を生み出します。
+            </p>
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="#contact">相談する</a>
+              <a class="btn btn--ghost" href="#works">作品を見る</a>
+            </div>
+            <dl class="hero__metrics">
+              <div>
+                <dt>実績年数</dt>
+                <dd>8年</dd>
+              </div>
+              <div>
+                <dt>プロジェクト数</dt>
+                <dd>120+</dd>
+              </div>
+              <div>
+                <dt>受賞歴</dt>
+                <dd>Design Awards 3件</dd>
+              </div>
+            </dl>
+          </div>
+          <div class="hero__visual" role="presentation">
+            <div class="hero__portrait">
+              <img src="https://images.unsplash.com/photo-1544723795-3fb6469f5b39?auto=format&fit=crop&w=720&q=80" alt="デザイナー田中ユキのポートレート" />
+            </div>
+            <div class="hero__card hero__card--project">
+              <span>Latest Project</span>
+              <strong>Futura Labs Rebranding</strong>
+              <p>ブランドストラテジーとビジュアル刷新を担当。</p>
+            </div>
+            <div class="hero__card hero__card--testimonial">
+              <blockquote>
+                「緻密なリサーチと繊細な表現が魅力。ビジネスゴールと体験価値を見事に両立させてくれました。」
+              </blockquote>
+              <cite>— Futura Labs CEO</cite>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="works" class="section section--alt" aria-labelledby="works-heading">
+        <div class="container">
+          <div class="section__intro">
+            <h2 id="works-heading">Selected Works</h2>
+            <p>ブランドを解釈し、視覚言語として再構築したプロジェクトの一部です。</p>
+          </div>
+          <div class="project-grid">
+            <article class="project-card">
+              <img src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?auto=format&fit=crop&w=900&q=80" alt="Futura Labs Rebranding モックアップ" />
+              <div class="project-card__body">
+                <h3>Futura Labs Rebranding</h3>
+                <p>ブランドアーキテクチャを再定義し、統合的なビジュアルシステムを構築。</p>
+                <ul>
+                  <li>ブランドストラテジー</li>
+                  <li>VIシステム</li>
+                  <li>ウェブデザイン</li>
+                </ul>
+              </div>
+            </article>
+            <article class="project-card">
+              <img src="https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=900&q=80" alt="Aurora App UI デザイン" />
+              <div class="project-card__body">
+                <h3>Aurora Mobile Experience</h3>
+                <p>ライフログアプリのUI/UX設計。エモーショナルなインタラクションを追求。</p>
+                <ul>
+                  <li>UXリサーチ</li>
+                  <li>UIデザイン</li>
+                  <li>プロトタイピング</li>
+                </ul>
+              </div>
+            </article>
+            <article class="project-card">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80" alt="Morioka Coffee ブランディング" />
+              <div class="project-card__body">
+                <h3>Morioka Coffee Identity</h3>
+                <p>地方ロースタリーのブランド刷新。地域らしさと洗練性のバランスを意識。</p>
+                <ul>
+                  <li>ネーミング開発</li>
+                  <li>パッケージデザイン</li>
+                  <li>店舗サイネージ</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+          <a class="btn btn--ghost" href="#contact">全プロジェクトの問い合わせ</a>
+        </div>
+      </section>
+
+      <section id="process" class="section" aria-labelledby="process-heading">
+        <div class="container">
+          <div class="section__intro">
+            <h2 id="process-heading">Design Process</h2>
+            <p>課題発見から実装まで、伴走型でプロジェクトをリードします。</p>
+          </div>
+          <ol class="process-list">
+            <li>
+              <h3>Discover</h3>
+              <p>リサーチとワークショップで課題と本質的な価値を抽出。</p>
+            </li>
+            <li>
+              <h3>Define</h3>
+              <p>ブランドコアとUX要件を定義し、ビジョンと戦略を言語化。</p>
+            </li>
+            <li>
+              <h3>Design</h3>
+              <p>モックアップやプロトタイプを制作し、定性定量の検証で洗練。</p>
+            </li>
+            <li>
+              <h3>Deliver</h3>
+              <p>スタイルガイドと実装支援で、ローンチ後も継続的にサポート。</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="about" class="section section--alt" aria-labelledby="about-heading">
+        <div class="container about">
+          <div class="about__content">
+            <h2 id="about-heading">About</h2>
+            <p>
+              デジタルとアナログの両方に精通したビジュアルデザイナー。テックスタートアップ、
+              製造業、教育業界のクライアントと協業し、ブランドの人格とプロダクトの体験価値を統合してきました。
+            </p>
+            <div class="about__facts">
+              <div>
+                <h3>強み</h3>
+                <ul>
+                  <li>ブランド戦略設計</li>
+                  <li>マルチプラットフォームでのアートディレクション</li>
+                  <li>モーション含むUIプロトタイピング</li>
+                </ul>
+              </div>
+              <div>
+                <h3>ツール</h3>
+                <ul>
+                  <li>Figma / Sketch</li>
+                  <li>Adobe CC (Ps, Ai, Id, Ae)</li>
+                  <li>Protopie, Principle</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="about__image">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=720&q=80" alt="デザイナーのワークスペース" />
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="section" aria-labelledby="services-heading">
+        <div class="container">
+          <div class="section__intro">
+            <h2 id="services-heading">Services</h2>
+            <p>ブランドとユーザー体験をつなげるサービスを提供しています。</p>
+          </div>
+          <div class="services-grid">
+            <article class="service-card">
+              <h3>Brand Strategy</h3>
+              <p>企業の目的と市場環境を踏まえたブランドコアの定義、価値提案の構築。</p>
+              <ul>
+                <li>ワークショップ設計</li>
+                <li>ブランドアーキテクチャ</li>
+                <li>メッセージングフレーム</li>
+              </ul>
+            </article>
+            <article class="service-card">
+              <h3>Visual Identity</h3>
+              <p>ロゴ、カラー、タイポグラフィなど一貫したビジュアルシステムをデザイン。</p>
+              <ul>
+                <li>ロゴ &amp; アイコン</li>
+                <li>スタイルガイド</li>
+                <li>ブランドアセット制作</li>
+              </ul>
+            </article>
+            <article class="service-card">
+              <h3>Product Design</h3>
+              <p>ユーザー中心のUI/UX設計とプロトタイピングでサービス体験を最適化。</p>
+              <ul>
+                <li>UXリサーチ</li>
+                <li>UI設計</li>
+                <li>デザインシステム構築</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt testimonials" aria-labelledby="testimonials-heading">
+        <div class="container">
+          <div class="section__intro">
+            <h2 id="testimonials-heading">Voices</h2>
+            <p>クライアントの声の一部をご紹介します。</p>
+          </div>
+          <div class="testimonial-list">
+            <article class="testimonial-card">
+              <p>
+                「ブランドの再構築を通じて、社内外のコミュニケーションがスムーズになりました。
+                ユーザーアンケートでも好感度が大幅に向上。」
+              </p>
+              <footer>
+                <strong>Sato Holdings</strong>
+                <span>Marketing Director</span>
+              </footer>
+            </article>
+            <article class="testimonial-card">
+              <p>
+                「複雑な要件をユーザーが直感的に理解できる体験に落とし込む力が素晴らしい。」
+              </p>
+              <footer>
+                <strong>NovaTech</strong>
+                <span>Product Manager</span>
+              </footer>
+            </article>
+            <article class="testimonial-card">
+              <p>
+                「データドリブンなアプローチで、KPIに直結するデザイン施策を提案してくれました。」
+              </p>
+              <footer>
+                <strong>Bright Education</strong>
+                <span>COO</span>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="insights-heading">
+        <div class="container insights">
+          <div class="section__intro">
+            <h2 id="insights-heading">Insights &amp; Notes</h2>
+            <p>デザインリサーチやプロセスに関する考察を綴っています。</p>
+          </div>
+          <div class="insight-list">
+            <article class="insight-card">
+              <span class="insight-card__category">Branding</span>
+              <h3>ブランド体験を一貫させるための5つの視点</h3>
+              <p>タッチポイントごとにブランディングが分断されないためのチェックリスト。</p>
+              <a href="#contact" class="insight-card__link">記事の詳細を問い合わせる</a>
+            </article>
+            <article class="insight-card">
+              <span class="insight-card__category">UX Research</span>
+              <h3>リモートユーザビリティテストの実践</h3>
+              <p>効率的に仮説検証を行うためのプロセス設計とツール選定のコツ。</p>
+              <a href="#contact" class="insight-card__link">ワークショップ資料を請求</a>
+            </article>
+            <article class="insight-card">
+              <span class="insight-card__category">Design Ops</span>
+              <h3>多拠点チームのためのデザインシステム運用</h3>
+              <p>コンポーネントのライフサイクル管理とコミュニケーションフローの整備。</p>
+              <a href="#contact" class="insight-card__link">導入支援の相談</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section section--accent" aria-labelledby="contact-heading">
+        <div class="container contact">
+          <div>
+            <h2 id="contact-heading">Project Inquiries</h2>
+            <p>
+              新規プロジェクトやリブランディングのご相談を随時受け付けています。
+              2営業日以内にご連絡いたします。
+            </p>
+            <div class="contact__details">
+              <a href="mailto:hello@yukitanaka.design">hello@yukitanaka.design</a>
+              <span>東京都渋谷区 / リモート対応可</span>
+              <div class="contact__social">
+                <a href="https://www.behance.net" target="_blank" rel="noreferrer">Behance</a>
+                <a href="https://dribbble.com" target="_blank" rel="noreferrer">Dribbble</a>
+                <a href="https://www.linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
+              </div>
+            </div>
+          </div>
+          <form class="contact-form" aria-label="コンタクトフォーム">
+            <label for="name">お名前</label>
+            <input id="name" name="name" type="text" placeholder="田中 太郎" required />
+
+            <label for="email">メールアドレス</label>
+            <input id="email" name="email" type="email" placeholder="name@example.com" required />
+
+            <label for="project">ご相談内容</label>
+            <textarea id="project" name="project" rows="4" placeholder="プロジェクトの背景や目的をご記入ください" required></textarea>
+
+            <button class="btn btn--primary" type="submit">送信する</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; 2024 Yuki Tanaka Design Studio. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js" defer></script>
+  </body>
+</html>
